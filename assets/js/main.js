@@ -140,16 +140,21 @@ window.addEventListener("DOMContentLoaded", () => {
   }
 
   // Google Maps erst nach aktiver Zustimmung laden, vorher geht keine Anfrage an Google.
+  // Ein Klick gilt für alle Karten der Seite.
+  const loadMap = (map) => {
+    const iframe = document.createElement("iframe");
+    iframe.src = map.dataset.mapSrc;
+    iframe.title = map.dataset.mapTitle;
+    iframe.referrerPolicy = "no-referrer-when-downgrade";
+    map.replaceChildren(iframe);
+  };
+
   document.querySelectorAll("[data-map-load]").forEach((button) => {
     button.hidden = false;
     button.addEventListener("click", () => {
-      const map = button.closest("[data-map-src]");
-      const iframe = document.createElement("iframe");
-      iframe.src = map.dataset.mapSrc;
-      iframe.title = map.dataset.mapTitle;
-      iframe.referrerPolicy = "no-referrer-when-downgrade";
-      map.replaceChildren(iframe);
-      iframe.focus();
+      const clickedMap = button.closest("[data-map-src]");
+      document.querySelectorAll("[data-map-src]").forEach(loadMap);
+      clickedMap.querySelector("iframe").focus();
     });
   });
 });

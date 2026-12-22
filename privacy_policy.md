@@ -133,13 +133,13 @@ description: Datenschutzerklärung der Website von Anna Jakob, BSc, Wahl-Physiot
             </div>
             <div id="google-maps">
                 <h5>Google Maps</h5>
-                <p>Auf unserer Startseite können Sie Karten des Dienstes Google Maps anzeigen lassen. Die Karten werden erst geladen, wenn Sie auf „Karte laden“ klicken. Vorher werden durch die Karten keine Daten an Google übermittelt.</p>
+                <p>Auf unserer Startseite können Sie Karten des Dienstes Google Maps anzeigen lassen. Die Karten werden erst geladen, wenn Sie auf „Karten laden“ klicken. Vorher werden durch die Karten keine Daten an Google übermittelt.</p>
                 <ol>
                     <li><b>Anbieter und Empfänger:</b>&nbsp;Google Ireland Limited, Gordon House, Barrow Street, Dublin 4, Irland</li>
                     <li><b>Verarbeitung personenbezogener Daten:</b>&nbsp;Insbesondere IP-Adresse, Browser- und Geräteinformationen, Referrer URL, Datum und Uhrzeit des Aufrufs sowie Daten zur Nutzung der Karte. Google kann dabei auch Cookies oder ähnliche Technologien einsetzen. Sind Sie bei Google angemeldet, kann Google die Daten Ihrem Konto zuordnen.</li>
                     <li><b>Zweck der Datenverarbeitung:</b>&nbsp;Darstellung unserer Standorte auf einer Karte.</li>
-                    <li><b>Rechtsgrundlage der Datenverarbeitung:</b>&nbsp;Ihre Einwilligung gemäß Art 6 Abs 1 lit a DSGVO und § 165 Abs 3 TKG 2021, die Sie durch den Klick auf „Karte laden“ erteilen.</li>
-                    <li><b>Widerruf:</b>&nbsp;Wir speichern Ihre Einwilligung nicht. Sie gilt nur für die jeweilige Karte und den aktuellen Seitenaufruf. Wenn Sie die Seite neu laden oder verlassen, wird die Karte nicht mehr angezeigt. Bereits übermittelte Daten sind davon nicht betroffen.</li>
+                    <li><b>Rechtsgrundlage der Datenverarbeitung:</b>&nbsp;Ihre Einwilligung gemäß Art 6 Abs 1 lit a DSGVO und § 165 Abs 3 TKG 2021, die Sie durch den Klick auf „Karten laden“ erteilen.</li>
+                    <li><b>Widerruf:</b>&nbsp;Wir speichern Ihre Einwilligung nicht. Sie gilt für alle Karten auf der Seite, aber nur für den aktuellen Seitenaufruf. Wenn Sie die Seite neu laden oder verlassen, werden die Karten nicht mehr angezeigt. Bereits übermittelte Daten sind davon nicht betroffen.</li>
                     <li><b>Übermittlung in Drittländer:</b>&nbsp;Google kann Daten auch an die Google LLC in den USA übermitteln. Informationen zu den dafür verwendeten Garantien finden Sie in der Datenschutzerklärung von Google.</li>
                     <li><b>Löschfristen:</b>&nbsp;Die Speicherdauer bei Google richtet sich nach den Vorgaben von Google. Wir selbst speichern dabei keine Daten.</li>
                     <li><b>Weitere Informationen:</b>&nbsp;<a href="https://policies.google.com/privacy?hl=de" target="_blank" rel="noopener noreferrer">Datenschutzerklärung von Google</a></li>
