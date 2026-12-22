@@ -1,0 +1,7 @@
+{% if site.data.karenz.active %}
+<aside class="karenz-banner" aria-label="Hinweis zur Karenz">
+  <div class="container">
+    <p><strong>{{ site.data.karenz.banner_title }}</strong> <span>{{ site.data.karenz.banner_text }}</span>{% unless page.permalink == "termin" %} <a href="{{ '/#termin' | relative_url }}">{{ site.data.karenz.banner_link }}</a>{% endunless %}</p>
+  </div>
+</aside>
+{% endif %}

@@ -3,6 +3,9 @@
   {% assign meta_title = page.title | append: " | " | append: site.title %}
 {% endif %}
 {% assign raw_description = page.description | default: page.header.description | default: site.description %}
+{% if site.data.karenz.active and page.karenz_in_description %}
+  {% assign raw_description = raw_description | prepend: " " | prepend: site.data.karenz.meta %}
+{% endif %}
 {% assign meta_description = raw_description | strip_html | strip_newlines | truncate: 160 %}
 {% assign page_image = page.image | default: page.header.image | default: site.og_image %}
 {% assign meta_image = page_image | relative_url | absolute_url %}

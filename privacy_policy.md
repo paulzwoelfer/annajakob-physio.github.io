@@ -2,6 +2,7 @@
 layout: page
 title: Datenschutz
 permalink: datenschutz
+description: Datenschutzerklärung der Website von Anna Jakob, BSc, Wahl-Physiotherapeutin in Graz.
 ---
 
 <div class="inner no-p-margin policy text-page">

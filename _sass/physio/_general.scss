@@ -70,7 +70,7 @@ main {
 }
 
 main section[id] {
-  scroll-margin-top: calc(var(--nav-height));
+  scroll-margin-top: var(--header-height, var(--nav-height));
 }
 
 .container {

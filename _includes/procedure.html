@@ -20,7 +20,7 @@
     </div>
 
     <div class="procedure__outro fade-up">
-      <p class="procedure__text">{{ section.text2 }}</p>
+      <p class="procedure__text">{{ section.text2 }}{% if site.data.karenz.active %} Aufgrund meiner Karenz sind derzeit keine Termine möglich.{% endif %}</p>
       <div class="procedure__quote">
         <p>{{ section.text3 }}</p>
       </div>

@@ -19,7 +19,7 @@ layout: base
           <p>{{ page.header.description }}</p>
         </div>
         <div class="hero__actions">
-          <a href="#termin" class="button button--primary">Termin buchen</a>
+          <a href="#termin" class="button button--primary">{% if site.data.karenz.active %}Info zu Terminen{% else %}Termin buchen{% endif %}</a>
           <a href="#behandlungen" class="button button--secondary">Behandlungen ansehen</a>
         </div>
         <div class="hero__divider" aria-hidden="true"></div>

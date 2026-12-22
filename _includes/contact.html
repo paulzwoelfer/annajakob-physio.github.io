@@ -4,14 +4,25 @@
 <section id="{{ section.section_id }}" class="section section--contact" aria-labelledby="{{ section.section_id }}-heading">
   <div class="container">
     <header class="section-header">
-      <span class="section-eyebrow">Terminbuchung</span>
-      <h2 class="section-title" id="{{ section.section_id }}-heading">Termin vereinbaren</h2>
+      <span class="section-eyebrow">{% if site.data.karenz.active %}Karenz{% else %}Terminbuchung{% endif %}</span>
+      <h2 class="section-title" id="{{ section.section_id }}-heading">{% if site.data.karenz.active %}{{ site.data.karenz.title }}{% else %}Termin vereinbaren{% endif %}</h2>
       <div class="section-line" aria-hidden="true"></div>
-      <p class="section-desc">{{ section.text }}</p>
+      <p class="section-desc">{% if site.data.karenz.active %}Hier finden Sie weiterhin meine Kontaktdaten.{% else %}{{ section.text }}{% endif %}</p>
     </header>
 
     <div class="contact-grid">
-      {% if online_action %}
+      {% if site.data.karenz.active %}
+        <div class="booking-panel fade-up">
+          <div class="contact-card__header">
+            <div class="contact-card__icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" stroke-width="2" fill="none"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+            </div>
+            <h3>{{ site.data.karenz.banner_title }}</h3>
+          </div>
+          <p>{{ site.data.karenz.text }}</p>
+          <p>{{ site.data.karenz.thanks }}</p>
+        </div>
+      {% elsif online_action %}
         <div class="booking-panel fade-up">
           <div class="contact-card__header">
             <div class="contact-card__icon" aria-hidden="true">
@@ -46,10 +57,11 @@
                 {% endcase %}
               </h3>
             </div>
+            {% if site.data.karenz.active %}<p class="karenz-contact-note">{{ site.data.karenz.contact_note }}</p>{% endif %}
             <p>
               {% case action.icon %}
-                {% when "mail-outline" %}Schreiben Sie mir eine E-Mail mit Ihrem Anliegen und Ihren Wunschterminen. Ich melde mich schnellstmöglich zurück.
-                {% when "call-outline" %}Rufen Sie mich gerne an, um einen Termin zu vereinbaren. Ich freue mich auf Ihren Anruf.
+                {% when "mail-outline" %}{% if site.data.karenz.active %}{{ site.email }}{% else %}Schreiben Sie mir eine E-Mail mit Ihrem Anliegen und Ihren Wunschterminen. Ich melde mich schnellstmöglich zurück.{% endif %}
+                {% when "call-outline" %}{% if site.data.karenz.active %}{{ site.phone }}{% else %}Rufen Sie mich gerne an, um einen Termin zu vereinbaren. Ich freue mich auf Ihren Anruf.{% endif %}
                 {% else %}Wenn Sie lieber über Social Media Kontakt aufnehmen, können Sie mir auch auf Instagram schreiben.
               {% endcase %}
             </p>

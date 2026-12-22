@@ -1,0 +1,47 @@
+.karenz-banner {
+  padding: 0.8rem 0;
+  background: #0b6575;
+  color: #fff;
+  text-align: center;
+
+  p {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 0.6rem;
+    margin: 0;
+    line-height: 1.5;
+  }
+
+  a {
+    font-weight: 700;
+    text-decoration: underline;
+    text-underline-offset: 0.2rem;
+
+    &:focus-visible {
+      outline-color: #fff;
+    }
+  }
+}
+
+// Die Terminseite hat für das Buchungstool keinen Innenabstand.
+.karenz-notice {
+  padding: clamp(1.5rem, 3vw, 2.25rem);
+
+  h2 {
+    margin-top: 0;
+  }
+}
+
+.contact-card .karenz-contact-note {
+  margin-bottom: 0.5rem;
+  color: var(--text);
+  font-weight: 700;
+}
+
+@media (max-width: 640px) {
+  .karenz-banner {
+    padding: 0.45rem 0;
+    font-size: 0.88rem;
+  }
+}

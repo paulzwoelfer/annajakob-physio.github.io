@@ -2,6 +2,7 @@
 layout: page
 title: Impressum
 permalink: impressum
+description: Impressum und Offenlegung der Website von Anna Jakob, BSc, Wahl-Physiotherapeutin in Graz.
 ---
 
 <div class="inner text-page">

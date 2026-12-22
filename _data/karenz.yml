@@ -1,0 +1,12 @@
+# Karenz-Hinweis auf der gesamten Website.
+# Sobald Anna wieder arbeitet: "active" auf false setzen.
+# Dann verschwinden alle Hinweise und die Online-Buchung ist wieder da.
+active: true
+banner_title: Derzeit in Karenz
+banner_text: Bis auf Weiteres keine Termine.
+banner_link: Mehr dazu
+title: Derzeit keine Termine möglich
+text: Ich bin derzeit in Karenz und kann bis auf Weiteres keine Termine vergeben. Wann ich wieder für Sie da bin, steht noch nicht fest. Sobald Termine wieder möglich sind, erfahren Sie es hier auf der Website.
+contact_note: "Bitte keine Terminanfragen: Ich vergebe derzeit keine Termine."
+thanks: Vielen Dank für Ihr Verständnis und Ihr Vertrauen!
+meta: "Derzeit in Karenz, bis auf Weiteres keine Termine."

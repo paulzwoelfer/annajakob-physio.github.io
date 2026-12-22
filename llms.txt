@@ -1,9 +1,16 @@
+---
+layout: null
+permalink: /llms.txt
+---
 # Anna Jakob, BSc - Wahl-Physiotherapeutin in Graz
 
 Diese Website beschreibt die physiotherapeutischen Leistungen von Anna Jakob, BSc in Graz, Oesterreich.
 Primäre Sprache der Inhalte ist Deutsch.
 
-## Wichtige Themen
+{% if site.data.karenz.active %}## Aktueller Status
+{{ site.data.karenz.meta }} Der Zeitpunkt der Rückkehr ist noch offen.
+
+{% endif %}## Wichtige Themen
 - Ganzheitliche Physiotherapie in Graz
 - Schroth-Therapie
 - Bewegungstherapie / Physiotherapie

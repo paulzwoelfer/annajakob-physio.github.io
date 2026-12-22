@@ -1,5 +1,6 @@
 window.addEventListener("DOMContentLoaded", () => {
   const nav = document.getElementById("mainNav");
+  const header = document.getElementById("siteHeader");
   const toggle = document.getElementById("navToggle");
   const navLinks = document.getElementById("navLinks");
   const footerYear = document.getElementById("footerYear");
@@ -12,6 +13,10 @@ window.addEventListener("DOMContentLoaded", () => {
     }
 
     document.documentElement.style.setProperty("--nav-height", `${nav.offsetHeight}px`);
+
+    if (header) {
+      document.documentElement.style.setProperty("--header-height", `${header.offsetHeight}px`);
+    }
   };
 
   if (footerYear) {

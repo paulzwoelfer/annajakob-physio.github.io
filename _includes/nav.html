@@ -18,9 +18,11 @@
       {% for item in site.data.menus.header %}
         <li><a href="{{ item.url | relative_url }}">{{ item.title }}</a></li>
       {% endfor %}
+      {% unless site.data.karenz.active %}
       <li>
         <a href="{{ '/#termin' | relative_url }}" class="is-button">Jetzt buchen</a>
       </li>
+      {% endunless %}
     </ul>
   </div>
 </nav>
