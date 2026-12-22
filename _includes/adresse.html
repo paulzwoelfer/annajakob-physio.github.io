@@ -31,13 +31,11 @@
             </a>
           </div>
 
-          <div class="address__map">
-            <iframe
-              src="https://www.google.com/maps?q={{ standort.adresse | uri_escape }}&output=embed"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              title="Karte: {{ site.praxis_name }}, {{ standort.adresse }}"
-            ></iframe>
+          <div class="address__map" data-map-src="https://www.google.com/maps?q={{ standort.adresse | uri_escape }}&output=embed" data-map-title="Karte: {{ standort.title }}, {{ standort.adresse }}">
+            <div class="address__map-consent">
+              <button type="button" class="button button--secondary" data-map-load aria-label="Karte laden: {{ standort.title }}" hidden>Karte laden</button>
+              <p>Beim Laden der Karte werden Daten, z.&nbsp;B. Ihre IP-Adresse, an Google übermittelt. Mit dem Klick stimmen Sie dem zu. <a href="{{ '/datenschutz#google-maps' | relative_url }}">Mehr im Datenschutz</a></p>
+            </div>
           </div>
         </article>
       {% endfor %}

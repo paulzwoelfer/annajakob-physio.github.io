@@ -69,7 +69,8 @@ main {
   display: block;
 }
 
-main section[id] {
+main section[id],
+#google-maps {
   scroll-margin-top: var(--header-height, var(--nav-height));
 }
 

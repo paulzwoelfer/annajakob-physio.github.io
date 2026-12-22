@@ -19,11 +19,11 @@ description: Impressum und Offenlegung der Website von Anna Jakob, BSc, Wahl-Phy
         <span><strong>Berufsbezeichnung:</strong> Physiotherapeutin</span><br/>
         <span><strong>Wahltherapeut/Wahltherapeutin</strong></span><br/>
         <span><strong>Aufsichtsbehörde: </strong><br/> 
-            a) Hygieneüberprüfung des Berufssitzes gem. § 8 MTD-G: zuständige Bezirksverwaltungsbehörde bzw. Magistrat: BH-Musterdorf/Magistrat Musterstadt<br/>
+            a) Hygieneüberprüfung des Berufssitzes gem. § 30 MTDG: Magistrat Graz als zuständige Bezirksverwaltungsbehörde<br/>
             b) Prüfung der Berufsberechtigung und Registrierung nach dem Gesundheitsberuferegister-Gesetz (GBRG): zuständige Registrierungsbehörde nach GBRG.
         </span><br/>
         <span><strong>Zuständiger Berufsverband:</strong> <a href="https://www.physioaustria.at/" target="_blank">Physio Austria, Bundesverband der PhysiotherapeutInnen Österreichs</a></span><br/>
-        <span><strong>Die Tätigkeit unterliegt dem MTD-Gesetz (BGBlNr. 460/1992 in der geltenden Fassung) </strong></span>
+        <span><strong>Die Tätigkeit unterliegt dem MTD-Gesetz 2024 – MTDG (BGBl. I Nr. 100/2024 in der geltenden Fassung) </strong></span>
     </p><br/>
 
    <p><span><strong>Haftungsausschluss</strong></span></p>

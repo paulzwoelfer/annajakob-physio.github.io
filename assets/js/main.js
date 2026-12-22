@@ -138,4 +138,18 @@ window.addEventListener("DOMContentLoaded", () => {
   } else {
     document.querySelectorAll(".fade-up").forEach((element) => element.classList.add("visible"));
   }
+
+  // Google Maps erst nach aktiver Zustimmung laden, vorher geht keine Anfrage an Google.
+  document.querySelectorAll("[data-map-load]").forEach((button) => {
+    button.hidden = false;
+    button.addEventListener("click", () => {
+      const map = button.closest("[data-map-src]");
+      const iframe = document.createElement("iframe");
+      iframe.src = map.dataset.mapSrc;
+      iframe.title = map.dataset.mapTitle;
+      iframe.referrerPolicy = "no-referrer-when-downgrade";
+      map.replaceChildren(iframe);
+      iframe.focus();
+    });
+  });
 });
